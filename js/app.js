@@ -1,5 +1,5 @@
     // API
-    const API = "https://jsonbek.uz/api/todos?style=comedy";
+    const API = "https://json-api.uz/api/project/fn44-amaliyot/cars";
     let cars = [];
     let currentPage = 0;
     const perPage = 9;
